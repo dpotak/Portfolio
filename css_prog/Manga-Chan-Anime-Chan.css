@@ -1,0 +1,359 @@
+/* ============================= */
+/* ОСНОВНЫЕ НАСТРОЙКИ */
+/* ============================= */
+
+:root {
+    --bg-main: #101312;
+    --bg-card: #191F1C;
+    --bg-card-hover: #202923;
+
+    --green-main: #39D98A;
+    --green-dark: #168653;
+
+    --text-main: #E5EAE7;
+    --text-secondary: #929D96;
+
+    --border-color: #303B34;
+
+    --shadow-green: 0 0 15px rgba(57, 217, 138, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.head_official {
+    width: 100%;
+    padding: 40px 7%;
+}
+
+.head {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Логотип и название */
+
+.Names {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 35px;
+}
+
+.img_logo {
+    width: 65px;
+    height: 65px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.name_projects {
+    color: var(--green-main);
+
+    font-size: 32px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+
+/* ============================= */
+/* PROJECT DESCRIPTION */
+/* ============================= */
+
+.p_opisanie {
+    background-color: var(--bg-card);
+
+    padding: 30px;
+    margin-bottom: 25px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+
+    box-shadow: var(--shadow-green);
+}
+
+.p_opisanie h3 {
+    color: var(--green-main);
+
+    font-size: 19px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.p_opisanie h3:first-child {
+    margin-top: 0;
+}
+
+.p_opisanie p {
+    color: var(--text-secondary);
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ============================= */
+/* DEVELOPMENT STATUS */
+/* ============================= */
+
+.status_devolopmenent {
+    background-color: var(--bg-card);
+
+    padding: 25px;
+    margin-bottom: 35px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+.status_devolopmenent h3 {
+    color: var(--green-main);
+    margin-bottom: 15px;
+}
+
+
+/* ============================= */
+/* PROJECT WORK */
+/* ============================= */
+
+.opisanine_projects {
+    max-width: 1200px;
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background-color: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+.p_op_projects {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.p_op_projects > div {
+    padding: 25px;
+
+    background-color: var(--bg-main);
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.p_op_projects > div:hover {
+    border-color: var(--green-main);
+    box-shadow: var(--shadow-green);
+}
+
+/* ============================= */
+/* SKILLS */
+/* ============================= */
+
+.skills {
+    max-width: 1200px;
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background-color: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+.skills ul {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 15px;
+
+    list-style: none;
+}
+
+.skills li {
+    padding: 15px;
+
+    text-align: center;
+
+    background-color: var(--bg-main);
+
+    color: var(--green-main);
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.skills li:hover {
+    background-color: var(--bg-card-hover);
+
+    border-color: var(--green-main);
+
+    transform: translateY(-4px);
+}
+
+/* ============================= */
+/* TECHNOLOGY STACK */
+/* ============================= */
+
+.skills {
+    max-width: 1200px;
+    width: 100%;
+
+    margin: 40px auto;
+    padding: 35px;
+
+    background-color: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+
+    box-shadow: var(--shadow-green);
+}
+
+/* Заголовок */
+
+.skills_title {
+    color: var(--green-main);
+
+    font-size: 26px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+/* Описание */
+
+.skills_description {
+    color: var(--text-secondary);
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+/* Список технологий */
+
+.skills_list {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 18px;
+
+    list-style: none;
+}
+
+/* Карточки */
+
+.skill_item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 65px;
+    padding: 15px;
+
+    background-color: var(--bg-main);
+
+    color: var(--text-main);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    text-align: center;
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+/* Наведение */
+
+.skill_item:hover {
+    color: var(--green-main);
+
+    border-color: var(--green-main);
+
+    background-color: var(--bg-card-hover);
+
+    box-shadow: var(--shadow-green);
+
+    transform: translateY(-4px);
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media screen and (max-width: 900px) {
+
+    .skills_list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .skills {
+        padding: 20px;
+        margin: 25px auto;
+        width: 95%;
+    }
+
+    .skills_title {
+        font-size: 22px;
+    }
+
+    .skills_list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .skill_item {
+        min-height: 55px;
+        font-size: 13px;
+    }
+
+}
+

@@ -178,6 +178,7 @@ exp_5: "Programming:",
 exp_5_1: "- Programmed practical work in Python",
 
 
+/*
 manga_chan_1: "• End-to-end development of a multilingual web platform (RU / EN / EE)",
 manga_chan_1_2: "• UI/UX design and layout using HTML5 and modern CSS",
 manga_chan_1_3: "• Frontend development with JavaScript and React:",
@@ -202,6 +203,16 @@ manga_chan_9_5: "– automated setup of Apache2 and MongoDB using Ansible + Dock
 manga_chan_10_1: "• Working MagicalVoxel:",
 manga_chan_10_2: "- Creating a logo shape for a website",
 manga_chan_10_3: "- Converting a MagicaVoxel file to .obj",
+
+*/
+
+
+my_contribution: "My Contribution:",
+manga_contribution_1: "• UI/UX design and frontend development",
+manga_contribution_2: "• Multilingual interface (RU / EN / EE)",
+manga_contribution_3: "• Backend and REST API development",
+manga_contribution_4: "• Database integration and infrastructure automation",
+manga_contribution_5: "More information at Project Details",
 
 
 wordpress_1: "Project Goals",
@@ -418,6 +429,7 @@ exp_4_5: "- ИТ-техническая поддержка школьного п
 exp_5: "Программирование:",
 exp_5_1: "- Практическая работа по программированию на Python",
 
+/*
 manga_chan_1: "• Разработка многоязычной веб-платформы (RU / EN / EE)",
 manga_chan_1_2: "• Дизайн и верстка UI/UX с использованием HTML5 и современного CSS",
 manga_chan_1_3: "• Разработка фронтенда с использованием JavaScript и React:",
@@ -442,6 +454,18 @@ manga_chan_9_5: "– автоматическая настройка Apache2 и 
 manga_chan_10_1: "• Работа с MagicalVoxel:",
 manga_chan_10_2: "- Создание формы логотипа для веб-сайта",
 manga_chan_10_3: "- Преобразование файла MagicaVoxel в .obj",
+
+
+*/ 
+
+
+my_contribution: "Мой вклад:",
+manga_contribution_1: "• Дизайн UI/UX и frontend-разработка",
+manga_contribution_2: "• Многоязычный интерфейс (RU / EN / EE)",
+manga_contribution_3: "• Разработка backend и REST API",
+manga_contribution_4: "• Интеграция базы данных и автоматизация инфраструктуры",
+manga_contribution_5: "Подробнее в разделе «Информация о проекте»",
+
 
 wordpress_1: "Цели проекта",
 wordpress_1_1: "Автоматизация настройки веб-сервера",
@@ -661,6 +685,8 @@ exp_4_5: "- IT-tehniline tugi kooli töötajatele ja õpilastele välisseadmete 
 exp_5: "Programmeerimine:",
 exp_5_1: "- Programmeeritud praktiline töö Pythonis",
 
+
+/* 
 manga_chan_1: "• Mitmekeelse veebiplatvormi (RU / EN / EE) terviklik arendus",
 manga_chan_1_2: "• UI/UX disain ja paigutus HTML5 ja kaasaegse CSS-i abil",
 manga_chan_1_3: "• Front-end arendus JavaScripti ja Reactiga:",
@@ -685,6 +711,17 @@ manga_chan_9_5: "– Apache2 ja MongoDB automatiseeritud seadistamine Ansible + 
 manga_chan_10_1: "• MagicalVoxeliga töötamine:",
 manga_chan_10_2: "- Veebisaidi logo kuju loomine",
 manga_chan_10_3: "- MagicaVoxeli faili teisendamine .obj-failiks",
+
+
+*/ 
+
+my_contribution: "Minu panus:",
+manga_contribution_1: "• UI/UX-disain ja frontendi arendamine",
+manga_contribution_2: "• Mitmekeelne kasutajaliides (RU / EN / EE)",
+manga_contribution_3: "• Backendi ja REST API arendamine",
+manga_contribution_4: "• Andmebaasi integreerimine ja infrastruktuuri automatiseerimine",
+manga_contribution_5: "Rohkem teavet leiad projekti üksikasjade lehelt",
+
 
 wordpress_1: "Projekti eesmärgid",
 wordpress_1_1: "Veebiserveri seadistamise automatiseerimine",

@@ -1,0 +1,640 @@
+/* ============================= */
+/* DEVELOPMENT PROCESS */
+/* ============================= */
+
+.opisanine_process {
+    max-width: 1200px;
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background-color: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+/* ============================= */
+/* FEATURES */
+/* ============================= */
+
+.features {
+    max-width: 1200px;
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background-color: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+.features > div {
+    padding: 20px;
+    margin-bottom: 15px;
+
+    background-color: var(--bg-main);
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.features > div:hover {
+    border-color: var(--green-main);
+}
+
+/* ============================= */
+/* PROJECT GALLERY */
+/* ============================= */
+
+.project_gallery {
+    max-width: 1200px;
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background-color: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.project_gallery img {
+    width: 100%;
+    height: auto;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+
+    transition: 0.3s ease;
+}
+
+.project_gallery img:hover {
+    border-color: var(--green-main);
+    transform: scale(1.02);
+}
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+@media screen and (max-width: 900px) {
+
+    .skills ul {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .head_official {
+        padding: 30px 4%;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .name_projects {
+        font-size: 22px;
+    }
+
+    .img_logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .p_opisanie {
+        padding: 20px;
+    }
+
+    .opisanine_projects,
+    .skills,
+    .opisanine_process,
+    .features,
+    .project_gallery {
+        padding: 20px;
+        margin: 25px 10px;
+    }
+
+    .p_op_projects {
+        grid-template-columns: 1fr;
+    }
+
+    .skills ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project_gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ============================= */
+/* PROJECT GALLERY */
+/* ============================= */
+
+.project_gallery {
+    max-width: 1200px;
+    width: 100%;
+
+    margin: 40px auto;
+    padding: 35px;
+
+    background-color: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+
+    box-shadow: var(--shadow-green);
+}
+
+/* Заголовок */
+
+.gallery_title {
+    color: var(--green-main);
+
+    font-size: 26px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+/* Описание */
+
+.gallery_description {
+    color: var(--text-secondary);
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+.names_my_text {
+    color: #39D98A;
+}
+
+/* =========================================================
+   MANGA-CHAN & ANIME-CHAN — FINAL PORTFOLIO POLISH
+   Append this block AFTER the existing CSS.
+   Existing color palette and original rules are preserved.
+   ========================================================= */
+
+/* Общая ширина и защита от горизонтальной прокрутки */
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    line-height: 1.7;
+}
+
+.head_official,
+.head,
+.opisanine_projects,
+.skills,
+.opisanine_process,
+.features,
+.project_gallery {
+    min-width: 0;
+}
+
+.head {
+    width: 100%;
+}
+
+/* Заголовок проекта */
+.Names {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.name_projects {
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+/* Блок знакомства с разработчиком */
+.name_inimesed {
+    margin: 25px 0 35px;
+    padding: 30px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: var(--shadow-green);
+}
+
+.names_my {
+    margin-bottom: 18px;
+}
+
+.names_my_text {
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.name_inimesed p {
+    color: var(--text-secondary);
+    margin: 8px 0;
+    line-height: 1.8;
+}
+
+/* Переключатели языков */
+.lannguage {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 20px;
+}
+
+.lannguage a,
+.portfolio_official a,
+.Social_media_link a {
+    text-decoration: none;
+}
+
+.lannguage button,
+.portfolio_official button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 46px;
+    min-height: 46px;
+    padding: 9px;
+    cursor: pointer;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    transition: background-color 0.25s ease, border-color 0.25s ease,
+                transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.lannguage button:hover,
+.portfolio_official button:hover {
+    background-color: var(--bg-card-hover);
+    border-color: var(--green-main);
+    box-shadow: var(--shadow-green);
+    transform: translateY(-2px);
+}
+
+.lannguage img,
+.portfolio_official img {
+    display: block;
+    max-width: 25px;
+    max-height: 25px;
+    object-fit: contain;
+}
+
+/* Социальные кнопки в блоке разработчика */
+.portfolio_official {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.portfolio_official button {
+    min-width: 48px;
+    min-height: 48px;
+}
+
+/* Основное описание проекта */
+.p_opisanie {
+    overflow: hidden;
+}
+
+.p_opisanie h3 {
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.p_opisanie h4 {
+    color: var(--text-main);
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 600;
+}
+
+.p_opisanie ul {
+    padding-left: 22px;
+    margin: 12px 0 18px;
+}
+
+.p_opisanie li {
+    color: var(--text-main);
+    padding-left: 3px;
+    margin: 7px 0;
+}
+
+.p_opisanie li::marker {
+    color: var(--green-main);
+}
+
+.p_opisanie .p_1_op_MangaChan,
+.p_opisanie .p_3_op_MangaChan,
+.p_opisanie .p_5_op_MangaChan,
+.p_opisanie .p_6_op_MangaChan,
+.p_opisanie .p_7_op_MangaChan,
+.p_opisanie .p_7_1_op_MangaChan {
+    overflow-wrap: anywhere;
+}
+
+/* Карточки работ, этапов и возможностей */
+.opisanine_projects,
+.opisanine_process,
+.features,
+.skills,
+.project_gallery {
+    width: min(1200px, calc(100% - 48px));
+}
+
+.projects_title,
+.process_title,
+.features_title,
+.skills_title,
+.gallery_title {
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.projects_description,
+.process_description,
+.features_description,
+.skills_description,
+.gallery_description {
+    max-width: 900px;
+}
+
+.p_op_projects,
+.process_container {
+    align-items: stretch;
+}
+
+.project_work_card,
+.process_item,
+.feature_card,
+.p_op_projects > div {
+    min-width: 0;
+    height: 100%;
+}
+
+.project_work_card h3,
+.process_item h3,
+.feature_card h4 {
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.project_work_card li {
+    line-height: 1.6;
+}
+
+.feature_group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.feature_group h3 {
+    grid-column: 1 / -1;
+}
+
+.feature_group .feature_card {
+    margin-bottom: 0;
+}
+
+/* Галерея: заголовок и описание занимают всю ширину,
+   изображения располагаются отдельной сеткой */
+.project_gallery {
+    display: block;
+}
+
+.gallery_container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+.gallery_item {
+    min-width: 0;
+}
+
+.gallery_item img {
+    height: clamp(190px, 24vw, 300px);
+    object-fit: contain;
+}
+
+.gallery_item h3 {
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.gallery_item p {
+    line-height: 1.65;
+}
+
+/* Ссылки галереи: пустые ссылки не занимают место */
+.Social_media {
+    margin-top: 25px;
+}
+
+.Social_media_link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.Social_media_link a:empty {
+    display: none;
+}
+
+/* Доступность клавиатурной навигации */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--green-main);
+    outline-offset: 4px;
+}
+
+/* Плавность без навязчивой анимации */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+/* Планшеты */
+@media screen and (max-width: 900px) {
+    .head_official {
+        padding: 30px 4%;
+    }
+
+    .opisanine_projects,
+    .skills,
+    .opisanine_process,
+    .features,
+    .project_gallery {
+        width: calc(100% - 40px);
+    }
+
+    .feature_group {
+        grid-template-columns: 1fr;
+    }
+
+    .feature_group h3 {
+        grid-column: auto;
+    }
+}
+
+/* Телефоны */
+@media screen and (max-width: 600px) {
+    .head_official {
+        padding: 22px 14px;
+    }
+
+    .Names {
+        justify-content: center;
+        text-align: center;
+        margin-bottom: 22px;
+    }
+
+    .name_projects {
+        font-size: clamp(20px, 6vw, 27px);
+    }
+
+    .img_logo {
+        flex: 0 0 52px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .lannguage {
+        justify-content: center;
+        margin-bottom: 18px;
+    }
+
+    .name_inimesed {
+        padding: 20px;
+        margin: 20px 0 25px;
+    }
+
+    .names_my_text {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    .portfolio_official {
+        justify-content: center;
+    }
+
+    .p_opisanie {
+        padding: 20px;
+    }
+
+    .p_opisanie p,
+    .p_opisanie li {
+        font-size: 14px;
+    }
+
+    .opisanine_projects,
+    .skills,
+    .opisanine_process,
+    .features,
+    .project_gallery {
+        width: 100%;
+        margin: 24px auto;
+        padding: 20px;
+    }
+
+    .projects_title,
+    .process_title,
+    .features_title,
+    .skills_title,
+    .gallery_title {
+        font-size: 22px;
+    }
+
+    .p_op_projects,
+    .process_container,
+    .gallery_container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .project_work_card,
+    .process_item,
+    .feature_card {
+        padding: 18px;
+    }
+
+    .skills_list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .skill_item {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .gallery_item img {
+        height: clamp(180px, 58vw, 260px);
+    }
+
+    .gallery_item h3 {
+        margin: 15px 15px 7px;
+        font-size: 17px;
+    }
+
+    .gallery_item p {
+        margin: 0 15px 17px;
+    }
+}
+
+/* Очень узкие экраны */
+@media screen and (max-width: 360px) {
+    .head_official {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .name_projects {
+        font-size: 19px;
+    }
+
+    .name_inimesed,
+    .p_opisanie,
+    .opisanine_projects,
+    .skills,
+    .opisanine_process,
+    .features,
+    .project_gallery {
+        padding: 16px;
+    }
+
+    .skills_list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+

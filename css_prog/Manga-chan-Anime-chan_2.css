@@ -1,0 +1,257 @@
+/* Контейнер галереи */
+
+.gallery_container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+/* Карточки */
+
+.gallery_item {
+    overflow: hidden;
+
+    background-color: var(--bg-main);
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+/* Изображения */
+
+.gallery_item img {
+    display: block;
+
+    width: 100%;
+    height: 260px;
+
+    object-fit: contain;
+
+    background-color: #0B0E0C;
+
+    padding: 10px;
+
+    transition: transform 0.3s ease;
+}
+
+/* Название */
+
+.gallery_item h3 {
+    color: var(--green-main);
+
+    font-size: 18px;
+
+    margin: 18px 18px 8px;
+}
+
+/* Описание карточки */
+
+.gallery_item p {
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    margin: 0 18px 20px;
+}
+
+/* Эффект наведения */
+
+.gallery_item:hover {
+    border-color: var(--green-main);
+
+    box-shadow: var(--shadow-green);
+
+    transform: translateY(-5px);
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media screen and (max-width: 1000px) {
+
+    .gallery_container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .project_gallery {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .gallery_title {
+        font-size: 22px;
+    }
+
+    .gallery_item img {
+        height: 100px;
+    }
+
+}
+
+/* ============================= */
+/* MY DEVELOPMENT WORK */
+/* ============================= */
+
+.projects_title,
+.process_title,
+.features_title {
+    color: var(--green-main);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.projects_description,
+.process_description,
+.features_description {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.p_op_projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project_work_card,
+.process_item,
+.feature_card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.project_work_card:hover,
+.process_item:hover,
+.feature_card:hover {
+    border-color: var(--green-main);
+    box-shadow: var(--shadow-green);
+    transform: translateY(-4px);
+}
+
+.project_work_card h3,
+.process_item h3,
+.feature_card h4 {
+    color: var(--green-main);
+    margin-bottom: 15px;
+}
+
+.project_work_card p,
+.process_item p,
+.feature_card p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.project_work_card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.project_work_card li {
+    color: var(--text-main);
+    margin-bottom: 8px;
+}
+
+
+/* ============================= */
+/* DEVELOPMENT PROCESS */
+/* ============================= */
+
+.opisanine_process {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 35px;
+
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+.process_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* ============================= */
+/* PLATFORM FEATURES */
+/* ============================= */
+
+.features {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 35px;
+
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+.feature_group {
+    margin-bottom: 35px;
+}
+
+.feature_group:last-child {
+    margin-bottom: 0;
+}
+
+.feature_group h3 {
+    color: var(--green-main);
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.feature_card {
+    margin-bottom: 15px;
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media screen and (max-width: 900px) {
+
+    .p_op_projects,
+    .process_container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .opisanine_projects,
+    .opisanine_process,
+    .features {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .projects_title,
+    .process_title,
+    .features_title {
+        font-size: 22px;
+    }
+
+    .project_work_card,
+    .process_item,
+    .feature_card {
+        padding: 18px;
+    }
+
+}

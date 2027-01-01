@@ -1,0 +1,204 @@
+
+/* ==========================================
+   MANGA-CHAN — PROJECT DESCRIPTION CARDS
+   ========================================== */
+
+.p_opisanie {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    width: min(1200px, calc(100% - 48px));
+    margin: 35px auto;
+    overflow: visible;
+}
+
+/* Individual description cards */
+.p_opisanie > div {
+    min-width: 0;
+    padding: 26px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: var(--shadow-green);
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+/* Hover effect */
+.p_opisanie > div:hover {
+    transform: translateY(-4px);
+    border-color: var(--green-main);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+/* Section headings */
+.p_opisanie h3 {
+    position: relative;
+    margin: 0 0 20px;
+    padding-bottom: 12px;
+    color: var(--text-main);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.p_opisanie h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 48px;
+    height: 3px;
+    background-color: var(--green-main);
+    border-radius: 5px;
+}
+
+/* Subheadings */
+.p_opisanie h4 {
+    margin: 0 0 14px;
+    color: var(--text-main);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.65;
+}
+
+/* Paragraphs */
+.p_opisanie p {
+    margin: 10px 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* Lists */
+.p_opisanie ul {
+    margin: 12px 0;
+    padding-left: 21px;
+}
+
+.p_opisanie li {
+    margin: 10px 0;
+    padding-left: 4px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.p_opisanie li::marker {
+    color: var(--green-main);
+}
+
+/* Emphasized text */
+.p_opisanie strong {
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+/* Remove unnecessary spacing */
+.p_opisanie br {
+    display: none;
+}
+
+/* Development status card */
+.p_opisanie .six_QUESTIONS_6 {
+    border-left: 3px solid var(--green-main);
+}
+
+/* Developer card */
+.p_opisanie .seven_QUESTIONS_7 {
+    border-left: 3px solid var(--green-main);
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .p_opisanie {
+        grid-template-columns: 1fr;
+        width: min(700px, calc(100% - 32px));
+        gap: 18px;
+    }
+
+    .p_opisanie > div {
+        padding: 23px;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+    .p_opisanie {
+        width: calc(100% - 24px);
+        margin: 22px auto;
+        gap: 14px;
+    }
+
+    .p_opisanie > div {
+        padding: 18px;
+        border-radius: 11px;
+    }
+
+    .p_opisanie h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .p_opisanie h4 {
+        font-size: 15px;
+    }
+
+    .p_opisanie p,
+    .p_opisanie li {
+        font-size: 14px;
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    .p_opisanie > div {
+        transition: none;
+    }
+
+    .p_opisanie > div:hover {
+        transform: none;
+    }
+}
+
+/* Clickable gallery images */
+.gallery_item img.zoomable {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+/* Lightbox background */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Enlarged image */
+.lightbox img {
+    max-width: 90%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* Close button */
+.lightbox_close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}

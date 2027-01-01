@@ -183,7 +183,7 @@ button:active,
 .p_10 .project_progress_bar { width: 10%; }   /* idea */
 .p_25 .project_progress_bar { width: 25%; }   /* planning */
 .p_50 .project_progress_bar { width: 50%; }   /* development */
-.p_75 .project_progress_bar { width: 75%; }   /* almost done */
+.p_75 .project_progress_bar { width: 79%; }   /* almost done */
 .p_100 .project_progress_bar { width: 100%; }  /* finished */
 
 /* ===== PROGRESS LABEL ===== */
